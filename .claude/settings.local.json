@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(node -e \"require\\('./routes/notes'\\); require\\('./server.js'\\)\")",
+      "Bash(curl -s http://localhost:8000/api/health)",
+      "Bash(kill %1)"
+    ]
+  }
+}
